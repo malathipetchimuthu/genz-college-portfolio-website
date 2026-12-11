@@ -1,0 +1,410 @@
+/* GenZ College of Engineering — static site styles
+   Design notes: blueprint navy + cool paper + machine teal + safety amber.
+   Amber is spent in one place only (hero rule / focus), everything else stays quiet.
+   Monospace is reserved for the hero title block, where drafting annotation earns it. */
+:root {
+  --ink: #122e4a;
+  --ink-deep: #0c2338;
+  --paper: #f5f7f8;
+  --white: #ffffff;
+  --teal: #0f766e;
+  --teal-dark: #0a5c56;
+  --amber: #d98e04;
+  --steel: #5b6e7d;
+  --line: #d5dde3;
+  --blueprint-line: rgba(255, 255, 255, 0.14);
+  --radius: 14px;
+  --max-width: 1180px;
+  --font-display: "Archivo", "Public Sans", system-ui, sans-serif;
+  --font-body: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", monospace;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+img, svg { max-width: 100%; }
+
+a { color: var(--teal-dark); }
+a:hover { color: var(--ink); }
+
+:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 50;
+  padding: 0.6rem 1rem;
+  background: var(--ink);
+  color: var(--white);
+  border-radius: 0 0 8px 8px;
+  transition: top 0.2s ease;
+}
+.skip-link:focus { top: 0; color: var(--white); }
+
+.wrap {
+  width: min(var(--max-width), 100% - 2.5rem);
+  margin-inline: auto;
+}
+
+/* ---------- Header / navigation ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.75rem;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: var(--ink);
+}
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  background: var(--ink);
+  color: var(--white);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  border-radius: 10px;
+}
+.brand-name { font-family: var(--font-display); font-weight: 800; line-height: 1.15; font-size: 1.05rem; }
+.brand-place { display: block; font-family: var(--font-body); font-weight: 400; font-size: 0.82rem; color: var(--steel); }
+
+.primary-nav ul {
+  display: flex;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.primary-nav a {
+  display: block;
+  padding: 0.55rem 0.95rem;
+  border-radius: 999px;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 600;
+}
+.primary-nav a:hover { background: #e7edef; color: var(--ink); }
+.primary-nav a[aria-current="page"] { background: var(--ink); color: var(--white); }
+
+.nav-toggle {
+  display: none;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  border-radius: 999px;
+  border: 2px solid var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn-primary { background: var(--ink); color: var(--white); }
+.btn-primary:hover { background: var(--teal-dark); border-color: var(--teal-dark); color: var(--white); }
+.btn-ghost { background: transparent; color: var(--ink); }
+.btn-ghost:hover { background: var(--white); color: var(--ink); }
+.btn-light { background: var(--white); border-color: var(--white); color: var(--ink); }
+.btn-light:hover { color: var(--teal-dark); }
+
+/* ---------- Hero: the blueprint sheet ---------- */
+.hero {
+  background: var(--ink-deep);
+  color: var(--white);
+  overflow: hidden;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 3rem;
+  align-items: center;
+  padding-block: 4.5rem 5rem;
+}
+.hero h1 {
+  margin: 0 0 1.25rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.4rem, 5.2vw, 4rem);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+/* The one amber moment on the page: the measuring rule under the headline. */
+.hero-rule {
+  width: 72px;
+  height: 5px;
+  margin: 0 0 1.5rem;
+  background: var(--amber);
+  border-radius: 3px;
+}
+.hero-lede { margin: 0 0 2rem; max-width: 34rem; font-size: 1.15rem; color: #d7e2ec; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.hero .btn-ghost { border-color: #9db4c6; color: var(--white); }
+.hero .btn-ghost:hover { background: rgba(255, 255, 255, 0.08); color: var(--white); }
+
+/* Blueprint sheet: graph grid + campus elevation + drawing title block.
+   Tricky part: the grid is two repeating linear-gradients, so no image asset is needed. */
+.blueprint {
+  margin: 0;
+  background:
+    linear-gradient(var(--blueprint-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--blueprint-line) 1px, transparent 1px),
+    var(--ink);
+  background-size: 34px 34px, 34px 34px, auto;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+}
+.blueprint svg { display: block; width: 100%; height: auto; }
+.title-block {
+  margin-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.45);
+  padding-top: 0.9rem;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+}
+.title-block dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.35rem 1.5rem;
+  margin: 0;
+}
+.title-block div { display: flex; justify-content: space-between; gap: 1rem; padding-block: 0.2rem; }
+.title-block dt { color: #9db4c6; }
+.title-block dd { margin: 0; font-weight: 600; text-align: right; }
+.blueprint figcaption { margin-top: 0.9rem; font-size: 0.85rem; color: #9db4c6; }
+
+/* ---------- Sections ---------- */
+.section { padding-block: 4.5rem; }
+.section > .wrap > h2, .page-head h1 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+}
+.section h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); margin: 0 0 1rem; max-width: 36rem; }
+.section .lede { max-width: 42rem; color: var(--steel); margin: 0 0 2.5rem; }
+.page-head { padding-block: 3.5rem 0; }
+.page-head h1 { font-size: clamp(2.2rem, 4.5vw, 3.4rem); margin: 0 0 1rem; }
+.page-head .lede { max-width: 44rem; color: var(--steel); font-size: 1.15rem; margin: 0; }
+
+/* Stats strip */
+.stats { background: var(--white); border-bottom: 1px solid var(--line); }
+.stats-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 0;
+  padding-block: 2.25rem;
+}
+.stats-list div { padding-inline: 1.5rem; border-left: 1px solid var(--line); }
+.stats-list div:first-child { border-left: 0; padding-left: 0; }
+.stats-list dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3vw, 2.6rem);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--teal-dark);
+}
+.stats-list dt { margin-top: 0.4rem; color: var(--steel); font-size: 0.95rem; }
+
+/* Editorial columns — deliberately not identical cards */
+.columns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+.columns article { border-top: 3px solid var(--ink); padding-top: 1.25rem; }
+.columns h3 { font-family: var(--font-display); font-size: 1.25rem; margin: 0 0 0.6rem; }
+.columns p { margin: 0; color: var(--steel); }
+
+/* Department spec list (rows, not cards) */
+.dept-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.dept-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.25rem 1.5rem;
+  align-items: baseline;
+  padding-block: 1.15rem;
+  border-bottom: 1px solid var(--line);
+}
+.dept-row h3 { margin: 0; font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; }
+.dept-row p { margin: 0; color: var(--steel); }
+.dept-tag {
+  grid-row: span 2;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--teal);
+  border-radius: 999px;
+  color: var(--teal-dark);
+  background: #eef6f4;
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.dept-row[hidden] { display: none; }
+.section-foot { margin-top: 1.75rem; }
+
+/* Filter buttons (About page) — motion answers the click: rows appear/disappear */
+.filter-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem; }
+.filter-btn {
+  padding: 0.5rem 1.1rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.filter-btn:hover { border-color: var(--ink); }
+.filter-btn[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--white); }
+
+/* Dark band: bus service */
+.band { background: var(--teal-dark); color: var(--white); }
+.band h2 { color: var(--white); }
+.band .lede { color: #cfe3df; }
+
+/* Bus route: dots + line, because stops really are a sequence */
+.route { list-style: none; display: flex; margin: 2.5rem 0 0; padding: 0; }
+.route li { flex: 1; position: relative; padding-top: 1.6rem; padding-right: 1rem; font-weight: 600; }
+.route li::before {
+  content: "";
+  position: absolute;
+  top: 6px; left: 0;
+  width: 13px; height: 13px;
+  border-radius: 50%;
+  background: var(--amber);
+}
+.route li::after {
+  content: "";
+  position: absolute;
+  top: 11px; left: 20px; right: 0;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.45);
+}
+.route li:last-child::after { display: none; }
+.route span { display: block; font-weight: 400; font-size: 0.9rem; color: #cfe3df; }
+
+/* Named bus routes under the schematic route (dark band, so light text) */
+.route-notes { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin: 2.5rem 0 0; padding: 0; }
+.route-notes li { border-top: 3px solid rgba(255, 255, 255, 0.55); padding-top: 1rem; color: #cfe3df; }
+.route-notes strong { display: block; color: var(--white); font-family: var(--font-display); margin-bottom: 0.4rem; }
+
+/* Fact table (About) */
+.fact-table { width: 100%; border-collapse: collapse; background: var(--white); border: 1px solid var(--line); }
+.fact-table caption { text-align: left; font-weight: 700; padding-bottom: 0.75rem; }
+.fact-table th, .fact-table td { padding: 0.9rem 1.1rem; text-align: left; border-top: 1px solid var(--line); vertical-align: top; }
+.fact-table th { width: 38%; font-weight: 600; color: var(--steel); }
+.fact-table td { font-weight: 600; }
+
+.split { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 3rem; align-items: start; }
+.split p { max-width: 38rem; }
+
+/* Contact */
+.contact-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 3rem; align-items: start; }
+address { font-style: normal; }
+.contact-details h3 { font-family: var(--font-display); margin: 1.75rem 0 0.5rem; font-size: 1.1rem; }
+.contact-details h3:first-child { margin-top: 0; }
+.contact-details p { margin: 0; color: var(--steel); }
+
+.field { margin-bottom: 1.25rem; }
+.field label { display: block; font-weight: 700; margin-bottom: 0.4rem; }
+.field input, .field select, .field textarea {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+}
+.field textarea { min-height: 9rem; resize: vertical; }
+.field-error { margin: 0.4rem 0 0; color: #9a3412; font-size: 0.92rem; }
+.form-note { color: var(--steel); font-size: 0.95rem; }
+.form-status { margin-top: 1.25rem; padding: 1rem 1.25rem; border-radius: var(--radius); background: #eef6f4; border: 1px solid var(--teal); }
+
+/* Footer */
+.site-footer { background: var(--ink-deep); color: #c4d3e0; padding-block: 3rem 2rem; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2.5rem; }
+.site-footer h2 { font-family: var(--font-display); color: var(--white); font-size: 1.1rem; margin: 0 0 0.75rem; }
+.site-footer p { margin: 0; max-width: 26rem; }
+.footer-links { list-style: none; margin: 0; padding: 0; }
+.footer-links a { color: #c4d3e0; text-decoration: none; }
+.footer-links a:hover { color: var(--white); text-decoration: underline; }
+.footer-base { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid rgba(255, 255, 255, 0.2); font-size: 0.9rem; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .hero-grid, .split, .contact-grid { grid-template-columns: 1fr; }
+  .columns, .route-notes { grid-template-columns: 1fr; gap: 1.75rem; }
+  .stats-list { grid-template-columns: 1fr 1fr; gap: 1.75rem 0; }
+  .stats-list div:nth-child(3) { border-left: 0; padding-left: 0; }
+  .footer-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
+  .nav-toggle { display: inline-flex; }
+  .primary-nav {
+    display: none;
+    position: absolute;
+    left: 1rem; right: 1rem; top: calc(100% + 0.5rem);
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: 0 18px 40px rgba(12, 35, 56, 0.18);
+    padding: 0.5rem;
+  }
+  .site-header { position: relative; }
+  .primary-nav[data-open="true"] { display: block; }
+  .primary-nav ul { flex-direction: column; }
+  .primary-nav a { padding: 0.75rem 1rem; }
+  .route { flex-direction: column; gap: 1.25rem; }
+  .route li { padding: 0 0 0 2rem; }
+  .route li::after { top: 22px; left: 11px; width: 3px; height: auto; bottom: -14px; right: auto; }
+  .dept-row { grid-template-columns: 1fr; }
+  .dept-tag { grid-row: auto; justify-self: start; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

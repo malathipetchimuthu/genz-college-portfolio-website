@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact GenZ College of Engineering, Malasiya — admissions, departments, and bus service enquiries.">
+  <title>Contact — GenZ College of Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Mono:wght@400;600&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">GZ</span>
+        <span class="brand-name">GenZ College of Engineering<span class="brand-place">Malasiya</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary" data-open="false">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap page-head">
+      <h1>Contact the college</h1>
+      <p class="lede">Admissions, department choices, campus visits, or bus routes — use the form or the office details below.</p>
+    </div>
+
+    <section class="section" aria-label="Contact details and form">
+      <div class="wrap contact-grid">
+        <!-- Replace the placeholder phone, email, and street address before publishing (see README). -->
+        <div class="contact-details">
+          <h3>College address</h3>
+          <address>
+            GenZ College of Engineering<br>
+            College Road<br>
+            Malasiya
+          </address>
+
+          <h3>Email</h3>
+          <p><a href="mailto:admissions@genz-college-of-engineering.example">admissions@genz-college-of-engineering.example</a></p>
+
+          <h3>Phone</h3>
+          <p><a href="tel:+0000000000">+00 0000 0000</a></p>
+
+          <h3>Office hours</h3>
+          <p>
+            Monday to Friday, 9:00 AM – 5:00 PM<br>
+            Saturday, 10:00 AM – 1:00 PM
+          </p>
+
+          <h3>Bus service enquiries</h3>
+          <p>Ask the office about routes and pickup points for your town. The college runs its own buses for students and staff.</p>
+        </div>
+
+        <div>
+          <form id="contact-form" novalidate>
+            <div class="field">
+              <label for="name">Your name</label>
+              <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error">
+              <p class="field-error" id="name-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Your email</label>
+              <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error">
+              <p class="field-error" id="email-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="department">Department you are asking about</label>
+              <select id="department" name="department" aria-describedby="department-error">
+                <option value="">Choose a department</option>
+                <option>Computer Science &amp; Engineering</option>
+                <option>Information Technology</option>
+                <option>Electronics &amp; Communication Engineering</option>
+                <option>Electrical &amp; Electronics Engineering</option>
+                <option>Mechanical Engineering</option>
+                <option>Civil Engineering</option>
+                <option>Chemical Engineering</option>
+                <option>Mechatronics &amp; Robotics</option>
+                <option>Biomedical Engineering</option>
+                <option>Automobile Engineering</option>
+                <option>General / admissions</option>
+                <option>Bus service</option>
+              </select>
+              <p class="field-error" id="department-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="message">Your message</label>
+              <textarea id="message" name="message" aria-describedby="message-error"></textarea>
+              <p class="field-error" id="message-error" hidden></p>
+            </div>
+
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <p class="form-note">
+              This is a static site with no server, so sending opens your mail app with the
+              message addressed and ready. Nothing is stored by this page.
+            </p>
+          </form>
+          <div class="form-status" id="form-status" role="status" hidden></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h2>GenZ College of Engineering</h2>
+          <p>An engineering college in Malasiya teaching 5,000 students across 10 departments, with 300 staff and its own bus service.</p>
+        </div>
+        <nav aria-label="Footer">
+          <h2>Pages</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Visit</h2>
+          <p>GenZ College of Engineering<br>Malasiya</p>
+        </div>
+      </div>
+      <p class="footer-base">© <span id="year">2026</span> GenZ College of Engineering. Built with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>

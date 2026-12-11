@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GenZ College of Engineering, Malasiya — 5,000 students, 300 staff, 10 departments, and its own bus service.">
+  <title>GenZ College of Engineering — Malasiya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Mono:wght@400;600&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">GZ</span>
+        <span class="brand-name">GenZ College of Engineering<span class="brand-place">Malasiya</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary" data-open="false">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero: headline beside the "drawing sheet" (campus elevation + title block) -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="wrap hero-grid">
+        <div>
+          <h1 id="hero-heading">Build things that last, in Malasiya.</h1>
+          <div class="hero-rule" aria-hidden="true"></div>
+          <p class="hero-lede">
+            GenZ College of Engineering brings 5,000 students and 300 staff together across ten
+            departments — with workshops, laboratories, and a bus fleet the college runs itself.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="about.html#departments">Explore departments</a>
+            <a class="btn btn-ghost" href="contact.html">Contact the college</a>
+          </div>
+        </div>
+
+        <figure class="blueprint">
+          <svg viewBox="0 0 520 230" role="img" aria-label="Line drawing of the campus teaching blocks, workshop, and a bus">
+            <g fill="none" stroke="#ffffff" stroke-width="2">
+              <line x1="10" y1="200" x2="510" y2="200"></line>
+              <rect x="30" y="90" width="110" height="110"></rect>
+              <rect x="160" y="60" width="90" height="140"></rect>
+              <rect x="270" y="110" width="120" height="90"></rect>
+              <rect x="410" y="130" width="80" height="70"></rect>
+              <line x1="250" y1="60" x2="250" y2="30"></line>
+              <line x1="250" y1="30" x2="330" y2="30"></line>
+              <line x1="300" y1="30" x2="308" y2="60"></line>
+              <circle cx="470" cy="45" r="16" stroke-dasharray="5 5"></circle>
+            </g>
+            <g fill="#ffffff" opacity="0.75">
+              <rect x="45" y="110" width="14" height="14"></rect><rect x="70" y="110" width="14" height="14"></rect>
+              <rect x="95" y="110" width="14" height="14"></rect><rect x="45" y="140" width="14" height="14"></rect>
+              <rect x="75" y="150" width="20" height="50"></rect>
+              <rect x="178" y="82" width="14" height="14"></rect><rect x="203" y="82" width="14" height="14"></rect>
+              <rect x="178" y="112" width="14" height="14"></rect><rect x="203" y="112" width="14" height="14"></rect>
+              <rect x="190" y="160" width="20" height="40"></rect>
+              <rect x="288" y="130" width="14" height="14"></rect><rect x="313" y="130" width="14" height="14"></rect>
+              <rect x="338" y="130" width="14" height="14"></rect><rect x="300" y="170" width="24" height="30"></rect>
+            </g>
+            <rect x="308" y="52" width="6" height="6" fill="#d98e04"></rect>
+          </svg>
+          <div class="title-block">
+            <dl>
+              <div><dt>Institution</dt><dd>GenZ Engineering</dd></div>
+              <div><dt>Location</dt><dd>Malasiya</dd></div>
+              <div><dt>Students</dt><dd>5,000</dd></div>
+              <div><dt>Staff</dt><dd>300</dd></div>
+              <div><dt>Departments</dt><dd>10</dd></div>
+              <div><dt>Transport</dt><dd>Own bus fleet</dd></div>
+            </dl>
+          </div>
+          <figcaption>Campus elevation — teaching blocks, workshops, and the college bus service, drawn as one sheet.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Key facts -->
+    <section class="stats" aria-label="College at a glance">
+      <div class="wrap">
+        <dl class="stats-list">
+          <div><dd data-count="5000">5,000</dd><dt>Students on campus</dt></div>
+          <div><dd data-count="300">300</dd><dt>Staff members</dt></div>
+          <div><dd data-count="10">10</dd><dt>Departments and courses</dt></div>
+          <div><dd>College-owned</dd><dt>Bus service for students and staff</dt></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- What studying here looks like -->
+    <section class="section" aria-labelledby="study-heading">
+      <div class="wrap">
+        <h2 id="study-heading">College life, centred on the workshop</h2>
+        <p class="lede">Engineering is learned by making things. Teaching at GenZ pairs classroom theory with laboratory and workshop time in every department.</p>
+        <div class="columns">
+          <article>
+            <h3>Learn by building</h3>
+            <p>Workshops and laboratories sit alongside lecture halls, so designs are tested with real materials, tools, and tolerances — not only on paper.</p>
+          </article>
+          <article>
+            <h3>One campus, ten departments</h3>
+            <p>With 5,000 students across ten departments, project teams naturally mix programmers, mechanical designers, and civil engineers.</p>
+          </article>
+          <article>
+            <h3>Getting here is handled</h3>
+            <p>The college runs its own bus service, connecting the campus with surrounding towns so students and staff are not dependent on public transport.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured departments -->
+    <section class="section" style="padding-top:0" aria-labelledby="departments-heading">
+      <div class="wrap">
+        <h2 id="departments-heading">Featured departments</h2>
+        <p class="lede">Four of the ten departments. The full list, with filters, is on the About page.</p>
+        <ul class="dept-list">
+          <li class="dept-row">
+            <h3>Computer Science &amp; Engineering</h3>
+            <span class="dept-tag">Computing</span>
+            <p>Software labs, systems coursework, and student-built applications.</p>
+          </li>
+          <li class="dept-row">
+            <h3>Mechanical Engineering</h3>
+            <span class="dept-tag">Core engineering</span>
+            <p>Design, manufacturing, and a central workshop.</p>
+          </li>
+          <li class="dept-row">
+            <h3>Civil Engineering</h3>
+            <span class="dept-tag">Core engineering</span>
+            <p>Structures, construction, and surveying practice.</p>
+          </li>
+          <li class="dept-row">
+            <h3>Electronics &amp; Communication</h3>
+            <span class="dept-tag">Core engineering</span>
+            <p>Circuits, embedded systems, and communication networks.</p>
+          </li>
+        </ul>
+        <p class="section-foot"><a class="btn btn-primary" href="about.html#departments">See all 10 departments</a></p>
+      </div>
+    </section>
+
+    <!-- Bus service band -->
+    <section class="section band" aria-labelledby="bus-heading">
+      <div class="wrap">
+        <h2 id="bus-heading">Our own buses, on our own timetable</h2>
+        <p class="lede">GenZ College of Engineering operates its own bus service for students and staff. Routes are planned around the teaching day, with stops at hostels, the sports block, and town pickup points.</p>
+        <ul class="route">
+          <li>Campus terminal<span>Main gate</span></li>
+          <li>Hostels<span>Morning pickup</span></li>
+          <li>Sports block<span>Evening return</span></li>
+          <li>Town stops<span>Surrounding areas</span></li>
+          <li>Back to campus<span>End of day</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Closing call to action -->
+    <section class="section" aria-labelledby="visit-heading">
+      <div class="wrap">
+        <h2 id="visit-heading">Plan a visit</h2>
+        <p class="lede">Admissions questions, department choices, or bus routes — send the college a message and we will point you to the right office.</p>
+        <a class="btn btn-primary" href="contact.html">Contact the college</a>
+        <a class="btn btn-ghost" href="about.html#admissions">See how admissions works</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h2>GenZ College of Engineering</h2>
+          <p>An engineering college in Malasiya teaching 5,000 students across 10 departments, with 300 staff and its own bus service.</p>
+        </div>
+        <nav aria-label="Footer">
+          <h2>Pages</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Visit</h2>
+          <p>GenZ College of Engineering<br>Malasiya</p>
+        </div>
+      </div>
+      <p class="footer-base">© <span id="year">2026</span> GenZ College of Engineering. Built with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>

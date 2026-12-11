@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About GenZ College of Engineering, Malasiya — 5,000 students, 300 staff, 10 departments, and a college-owned bus service.">
+  <title>About — GenZ College of Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Mono:wght@400;600&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">GZ</span>
+        <span class="brand-name">GenZ College of Engineering<span class="brand-place">Malasiya</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary" data-open="false">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap page-head">
+      <h1>About GenZ College of Engineering</h1>
+      <p class="lede">A 5,000-student engineering college in Malasiya, built around workshops and laboratories — and the buses that get everyone there.</p>
+    </div>
+
+    <!-- Story + fact table -->
+    <section class="section" aria-labelledby="story-heading">
+      <div class="wrap split">
+        <div>
+          <h2 id="story-heading">What the college is</h2>
+          <p>
+            GenZ College of Engineering teaches across ten departments, from computing to civil
+            engineering. Students learn theory in the classroom and then apply it in laboratories
+            and workshops on the same campus.
+          </p>
+          <p>
+            The college employs 300 staff for its 5,000 students — roughly 17 students for every
+            staff member. Because the college runs its own buses, students can travel from the
+            surrounding towns without depending on public transport timetables.
+          </p>
+          <p>
+            This portfolio site is a static snapshot of that life: the departments, the workshop
+            culture, and the practical details a prospective student needs first.
+          </p>
+        </div>
+        <table class="fact-table">
+          <caption>College facts</caption>
+          <tbody>
+            <tr><th scope="row">College name</th><td>GenZ College of Engineering</td></tr>
+            <tr><th scope="row">Place</th><td>Malasiya</td></tr>
+            <tr><th scope="row">Students</th><td>5,000</td></tr>
+            <tr><th scope="row">Staff</th><td>300</td></tr>
+            <tr><th scope="row">Departments / courses</th><td>10</td></tr>
+            <tr><th scope="row">Transport</th><td>College-owned bus service</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- All 10 departments, filterable. Department names: edit freely in this list. -->
+    <section class="section" id="departments" style="padding-top:0" aria-labelledby="departments-heading">
+      <div class="wrap">
+        <h2 id="departments-heading">Our 10 departments</h2>
+        <p class="lede">Filter by family to compare computing, core engineering, and emerging fields.</p>
+
+        <div class="filter-bar" role="group" aria-label="Filter departments">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All departments</button>
+          <button class="filter-btn" type="button" data-filter="computing" aria-pressed="false">Computing</button>
+          <button class="filter-btn" type="button" data-filter="core" aria-pressed="false">Core engineering</button>
+          <button class="filter-btn" type="button" data-filter="emerging" aria-pressed="false">Emerging fields</button>
+        </div>
+        <p id="dept-count" aria-live="polite" style="color:var(--steel);margin-top:0">Showing 10 departments</p>
+
+        <ul class="dept-list" id="dept-list">
+          <li class="dept-row" data-category="computing">
+            <h3>Computer Science &amp; Engineering</h3><span class="dept-tag">Computing</span>
+            <p>Software development, data structures, and systems programming.</p>
+          </li>
+          <li class="dept-row" data-category="computing">
+            <h3>Information Technology</h3><span class="dept-tag">Computing</span>
+            <p>Networks, databases, and cloud infrastructure.</p>
+          </li>
+          <li class="dept-row" data-category="core">
+            <h3>Electronics &amp; Communication Engineering</h3><span class="dept-tag">Core engineering</span>
+            <p>Circuits, signals, embedded systems, and communication networks.</p>
+          </li>
+          <li class="dept-row" data-category="core">
+            <h3>Electrical &amp; Electronics Engineering</h3><span class="dept-tag">Core engineering</span>
+            <p>Power systems, machines, and control engineering.</p>
+          </li>
+          <li class="dept-row" data-category="core">
+            <h3>Mechanical Engineering</h3><span class="dept-tag">Core engineering</span>
+            <p>Design, manufacturing processes, and the central workshop.</p>
+          </li>
+          <li class="dept-row" data-category="core">
+            <h3>Civil Engineering</h3><span class="dept-tag">Core engineering</span>
+            <p>Structures, construction management, and surveying.</p>
+          </li>
+          <li class="dept-row" data-category="core">
+            <h3>Chemical Engineering</h3><span class="dept-tag">Core engineering</span>
+            <p>Process engineering and plant-scale problem solving.</p>
+          </li>
+          <li class="dept-row" data-category="emerging">
+            <h3>Mechatronics &amp; Robotics</h3><span class="dept-tag">Emerging fields</span>
+            <p>Mechanical, electronic, and software systems combined.</p>
+          </li>
+          <li class="dept-row" data-category="emerging">
+            <h3>Biomedical Engineering</h3><span class="dept-tag">Emerging fields</span>
+            <p>Medical devices, instrumentation, and health technology.</p>
+          </li>
+          <li class="dept-row" data-category="emerging">
+            <h3>Automobile Engineering</h3><span class="dept-tag">Emerging fields</span>
+            <p>Vehicle design, systems, and sustainable transport.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Admissions: a real sequence, so numbered steps are appropriate here -->
+    <section class="section" id="admissions" style="padding-top:0" aria-labelledby="admissions-heading">
+      <div class="wrap">
+        <h2 id="admissions-heading">How admissions works</h2>
+        <p class="lede">Three steps from first question to confirmed place. Dates and the document list are confirmed by the admissions office for each intake.</p>
+        <div class="columns">
+          <article>
+            <h3>1. Enquire and visit</h3>
+            <p>Message the college from the Contact page, or visit the campus in Malasiya. Ask about departments, bus routes, and student life before you apply.</p>
+          </article>
+          <article>
+            <h3>2. Choose a department</h3>
+            <p>Pick from the 10 departments above. The admissions office confirms eligibility and seat availability for the course you choose.</p>
+          </article>
+          <article>
+            <h3>3. Apply and confirm</h3>
+            <p>Submit the application and documents the office asks for, confirm your place, and arrange your bus route for the first term.</p>
+          </article>
+        </div>
+        <p class="section-foot"><a class="btn btn-primary" href="contact.html">Start with an enquiry</a></p>
+      </div>
+    </section>
+
+    <!-- Campus life + buses -->
+    <section class="section band" aria-labelledby="campus-heading">
+      <div class="wrap">
+        <h2 id="campus-heading">A campus that moves on its own buses</h2>
+        <p class="lede">
+          The college-owned bus service is part of daily life at GenZ: students and staff travel to
+          campus on routes planned around lectures, laboratory sessions, and hostel timings.
+          Route details and pickup points are confirmed by the transport office — ask on the
+          Contact page.
+        </p>
+        <ul class="route">
+          <li>Hostels<span>Morning pickup</span></li>
+          <li>Campus terminal<span>Classes and labs</span></li>
+          <li>Workshop block<span>Practical sessions</span></li>
+          <li>Town stops<span>Return journeys</span></li>
+        </ul>
+        <ul class="route-notes">
+          <li><strong>Route A — Hostel shuttle</strong>Hostel blocks to the main gate and teaching blocks, for residents at the start and end of the college day.</li>
+          <li><strong>Route B — Town day scholars</strong>Town pickup points to the campus terminal and workshop block, timed around morning classes and labs.</li>
+          <li><strong>Route C — Evening return</strong>Teaching blocks via the sports block back to the hostels and town stops after the last session.</li>
+        </ul>
+        <p class="section-foot"><a class="btn btn-light" href="contact.html">Ask about bus routes</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h2>GenZ College of Engineering</h2>
+          <p>An engineering college in Malasiya teaching 5,000 students across 10 departments, with 300 staff and its own bus service.</p>
+        </div>
+        <nav aria-label="Footer">
+          <h2>Pages</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Visit</h2>
+          <p>GenZ College of Engineering<br>Malasiya</p>
+        </div>
+      </div>
+      <p class="footer-base">© <span id="year">2026</span> GenZ College of Engineering. Built with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>
