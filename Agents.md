@@ -62,12 +62,12 @@ Change any of them and the matching page is a one-file edit.
 | --- | --- | --- |
 | 1 | One-page anchors vs separate pages | Separate `index` / `about` / `contact` pages, matching "Home page, About page, Contact page" |
 | 2 | Visual direction | Blueprint/drawing-office theme: deep blueprint navy, cool paper, machine teal, sparing safety amber |
-| 3 | Exact phone / email / address | Clearly-marked placeholders — **replace before publishing** (see README). Confirmed in Round 2: keep placeholders until real details are supplied |
+| 3 | Exact phone / email / address | Email `example123@gmail.com` and phone `1234567894` supplied by the college and now on the site; street address still to add (place shown: Malasiya) |
 | 4 | Names of the 10 departments | Standard 10 engineering names, confirmed in Round 3 as the suitable list for this project; edit in `about.html` (and the Contact form list) if the real list differs |
 | 5 | Photos / logo | Inline SVG drawing + text monogram, no external images to license or host. Confirmed in Round 2: keep the SVG drawing |
 | 6 | Primary audience | Prospective students deciding where to study; clean code/structure underneath serves a project examiner secondarily |
 | 7 | Place name | Keep "Malasiya" exactly as written in the original brief — do not invent a town or change the spelling |
-| 8 | Real contact facts (Q9) | Suitable demo placeholders kept and clearly marked — real email/phone/address swap into `contact.html` + `script.js` when supplied (see README checklist); no invented "real" contacts |
+| 8 | Real contact facts (Q9) | Email/phone supplied by the user and applied to `contact.html` + `script.js`; street address remains the only contact placeholder (see README checklist) |
 | 9 | Admissions content (Q10) | Generic 3-step admissions process on About (`#admissions`); no invented eligibility criteria, fees, or dates — the admissions office confirms these per intake |
 | 10 | Bus routes (Q11) | Routes A/B/C with generic campus stops on About; no invented towns or timings — the transport office confirms the full timetable |
 

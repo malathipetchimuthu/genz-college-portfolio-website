@@ -1,9 +1,9 @@
 // GenZ College of Engineering — small dependency-free behaviours.
 // Keep each function short (project rule); comment only the tricky parts.
 
-// Replace before publishing: the contact form (no backend) opens the
-// visitor's mail app addressed to this email. See README.
-var CONTACT_EMAIL = "admissions@genz-college-of-engineering.example";
+// The contact form (no backend) opens the visitor's mail app
+// addressed to this email.
+var CONTACT_EMAIL = "example123@gmail.com";
 
 function setYear() {
   var el = document.getElementById("year");

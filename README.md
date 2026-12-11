@@ -32,13 +32,15 @@ python -m http.server 8000
 
 ## Replace before publishing
 
-These are placeholders, chosen so the site can be built before the real details
-were supplied (see the grill-me decisions in `Agents.md`):
+Email and phone below were supplied by the college and are already on the site.
+The remaining items are placeholders, chosen so the site could be built before
+the real details were supplied (see the grill-me decisions in `Agents.md`):
 
-- [ ] **Email** — `admissions@genz-college-of-engineering.example` in `contact.html`
-      and the `CONTACT_EMAIL` constant at the top of `script.js`.
-- [ ] **Phone** — `+00 0000 0000` in `contact.html`.
-- [ ] **Street address** — "College Road, Malasiya" in `contact.html`.
+- [x] **Email** — `example123@gmail.com` in `contact.html` and the
+      `CONTACT_EMAIL` constant at the top of `script.js`.
+- [x] **Phone** — `1234567894` in `contact.html`.
+- [ ] **Street address** — only the place ("Malasiya") is shown in
+      `contact.html`; add the street address when available.
 - [ ] **Office hours** in `contact.html`, if they differ.
 - [ ] **Department names** — the standard 10 names in `about.html`
       (and the matching `<option>` list in `contact.html`). Edit both places.
